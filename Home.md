@@ -1,1 +1,1 @@
-Welcome to the data_driven_process wiki!
+[Что такое данные?](https://github.com/severnij/data_driven_process/wiki/%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%3F-(What-is-data%3F))
